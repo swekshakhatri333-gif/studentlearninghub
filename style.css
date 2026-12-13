@@ -1,3 +1,6 @@
+
+/* GENERAL STYLING */
+
 * {
     margin: 0;
     padding: 0;
@@ -14,6 +17,7 @@ body {
     color: #263238;
     line-height: 1.6;
 }
+
 
 /* HEADER */
 
@@ -54,6 +58,7 @@ body {
 .nav-links a:hover {
     color: #38bdf8;
 }
+
 
 /* HERO SECTION */
 
@@ -97,18 +102,6 @@ figcaption {
     color: #475569;
 }
 
-.btn {
-    display: inline-block;
-    background-color: #2563eb;
-    color: white;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 6px;
-}
-
-.btn:hover {
-    background-color: #172554;
-}
 
 /* COMMON SECTION STYLING */
 
@@ -126,7 +119,8 @@ section h2 {
     margin-bottom: 25px;
 }
 
-/* COURSE CARDS - CSS GRID */
+
+/* COURSE CARDS */
 
 .course-grid {
     display: grid;
@@ -159,9 +153,51 @@ section h2 {
     color: #1e40af;
 }
 
+.course-level,
+.course-length {
+    display: inline-block;
+    margin-top: 12px;
+    margin-right: 5px;
+    padding: 5px 10px;
+    background-color: #e0f2fe;
+    color: #172554;
+    border-radius: 5px;
+    font-size: 13px;
+}
 
 
-/* RESOURCE SECTION - CSS GRID */
+/* BEGINNER SECTION */
+
+.beginner-section {
+    background-color: #eaf2ff;
+}
+
+
+/* COURSE AT A GLANCE */
+
+.glance-section {
+    background-color: white;
+}
+
+.summary-list {
+    margin: 20px 0 20px 25px;
+}
+
+.summary-list li {
+    margin-bottom: 10px;
+}
+
+.total-weeks {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e0f2fe;
+    border-left: 4px solid #2563eb;
+    font-weight: bold;
+    color: #172554;
+}
+
+
+/* RESOURCE SECTION */
 
 .resources {
     background-color: #eaf2ff;
@@ -180,6 +216,7 @@ section h2 {
     border-radius: 10px;
     border-left: 4px solid #2563eb;
 }
+
 
 /* MULTIMEDIA SECTION */
 
@@ -212,12 +249,10 @@ section h2 {
     margin-top: 20px;
 }
 
-/* ABOUT AND SIDEBAR - CSS GRID */
+
+/* ABOUT SECTION */
 
 .information {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 30px;
     background-color: #e0f2fe;
 }
 
@@ -225,20 +260,6 @@ section h2 {
     margin: 15px 0 0 25px;
 }
 
-.sidebar {
-    background-color: white;
-    padding: 25px;
-    border-radius: 12px;
-}
-
-.sidebar article {
-    border-bottom: 1px solid #ddd;
-    padding: 15px 0;
-}
-
-.sidebar h3 {
-    color: #2563eb;
-}
 
 /* FOOTER */
 
@@ -257,6 +278,7 @@ section h2 {
     margin-top: 8px;
 }
 
+
 /* TABLET RESPONSIVENESS */
 
 @media (max-width: 900px) {
@@ -273,10 +295,8 @@ section h2 {
         font-size: 32px;
     }
 
-    .information {
-        grid-template-columns: 1fr;
-    }
 }
+
 
 /* MOBILE RESPONSIVENESS */
 
@@ -315,4 +335,5 @@ section h2 {
     .course-card img {
         height: 200px;
     }
+
 }
